@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=UI
+comment1.params=
+comment1.target=UI()
+comment2.params=world
+comment2.target=void\ addedToWorld(greenfoot.World)
+comment3.params=
+comment3.target=void\ naechstesProfil()
+comment4.params=
+comment4.target=void\ zeichneKarte()
+comment5.params=
+comment5.target=void\ act()
+numComments=6
